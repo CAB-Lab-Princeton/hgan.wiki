@@ -26,7 +26,7 @@ To contribute to the code, follow these guidelines to set up a local environment
 1. Clone the repository and enter it:
    ```
    git clone git@github.com:CAB-Lab-Princeton/hgan.git
-   cd wbi
+   cd hgan
    ```
 
 2. Install the package in editable mode and any optional development dependencies:
